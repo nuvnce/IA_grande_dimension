@@ -1,0 +1,11 @@
+# Ignorer les environnements virtuels
+env/
+venv/
+
+# Ignorer les données brutes et converties
+data/
+!data/splits/        # MAIS garder les splits (index CSV)
+
+# Ignorer les résultats générés
+results_eval/
+figures/

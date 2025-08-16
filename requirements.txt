@@ -1,0 +1,33 @@
+# Core
+numpy
+pandas
+scipy
+
+# Medical imaging
+nibabel
+SimpleITK
+pydicom
+scikit-image
+opencv-python
+
+# Deep Learning
+torch>=2.1.0
+torchvision
+torchaudio
+pytorch-lightning
+monai
+medpy
+
+# Diffusion & Transformers
+diffusers
+transformers
+accelerate
+
+# Visualisation & Interactif
+matplotlib
+seaborn
+ipywidgets
+
+# Utils
+tqdm
+python-dotenv
